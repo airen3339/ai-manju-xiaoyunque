@@ -11,20 +11,20 @@
     {
       "name": "showcase page content",
       "ok": true,
-      "detail": "html_len=25871"
+      "detail": "html_len=25886"
     },
     {
       "name": "GET /samples/catalog.json",
       "ok": true,
-      "detail": "status=200 size=3482"
+      "detail": "status=200 size=3496"
     },
     {
-      "name": "GET /samples/xunyu_yingxiandi.mp4?v=202605291015",
+      "name": "GET /samples/xunyu_yingxiandi.mp4?v=202605291900",
       "ok": true,
-      "detail": "status=200 bytes=21338980"
+      "detail": "status=200 bytes=20421669"
     },
     {
-      "name": "GET /samples/xunyu_yingxiandi.jpg?v=202605291015",
+      "name": "GET /samples/xunyu_yingxiandi.jpg?v=202605291900",
       "ok": true,
       "detail": "status=200"
     },

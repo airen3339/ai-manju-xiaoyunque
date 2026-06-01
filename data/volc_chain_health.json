@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-05-29T14:19:25.175622+00:00",
+  "results": [
+    {
+      "name": "ARK chat (Doubao Seed 1.6)",
+      "ok": false,
+      "elapsed_ms": 60880,
+      "detail": "",
+      "skipped": false,
+      "error": "The read operation timed out",
+      "extra": {}
+    },
+    {
+      "name": "Seedream image (Volc, direct)",
+      "ok": true,
+      "elapsed_ms": 5117,
+      "detail": "https://p9-aiop-sign.byteimg.com/tos-cn-i-vuqhorh59i/202605292219008F5E965EB364971DA2AC-2983-0~tplv-vuqhorh59i-image-v1.image?rk3s=7f9e702d&x-expires=1780150744&x-signature=B%2FPW59hhOzG%2BkYr1yBoUVQdXKWc%3D",
+      "skipped": false,
+      "error": "",
+      "extra": {}
+    },
+    {
+      "name": "Skylark Visual submit (probe)",
+      "ok": true,
+      "elapsed_ms": 789,
+      "detail": "task_id=8026222214211306348",
+      "skipped": false,
+      "error": "",
+      "extra": {}
+    },
+    {
+      "name": "TOS bucket list_prefix (S3-compat)",
+      "ok": false,
+      "elapsed_ms": 21590,
+      "detail": "",
+      "skipped": false,
+      "error": "ClientError: An error occurred (400) when calling the ListObjectsV2 operation: Bad Request",
+      "extra": {}
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "ok": 2,
+    "skipped": 0,
+    "failed": 2
+  }
+}

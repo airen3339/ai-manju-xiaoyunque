@@ -17,7 +17,11 @@
         "CORS_ORIGINS": "*",
         "DATABASE_URL": "sqlite:////tmp/xyq.db",
         "EMBEDDED_WORKER": "0",
-        "STORAGE_DIR": "/tmp/storage"
+        "STORAGE_DIR": "/tmp/storage",
+        "VOLC_ACCESS_KEY": "AKLTMzBlMjZjZTQ0N2MwNDgzYzliMzcyYWU5M2FmYjIxYmM",
+        "VOLC_SECRET_KEY": "TVRaaVl6WTBZekZtWVRsak5ETm1NbUptWkdJMFptTXpPVEZoTmpkak5qYw==",
+        "HAPPYHORSE_API_KEY": "sk-cc27a49381284ebab2992c60d58a9bd2",
+        "DASHSCOPE_API_KEY": "sk-cc27a49381284ebab2992c60d58a9bd2"
       }
     }
   ]
